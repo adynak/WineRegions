@@ -1508,6 +1508,30 @@
         ]
       },
       {
+        "id": 159,
+        "name": "Cranberry Martini",
+        "category": "Vodka",
+        "portions": "1",
+        "ingredients": [
+          {
+            "id": 443,
+            "name": "2 oz Vodka"
+          },
+          {
+            "id": 444,
+            "name": "1 oz Cranberry Juice"
+          },
+          {
+            "id": 445,
+            "name": "1 oz Lime Juice"
+          },
+          {
+            "id": 446,
+            "name": "1/2 oz Simple Syrup"
+          }
+        ]
+      },
+      {
         "id": 58,
         "name": "Gotham",
         "category": "Vodka",
